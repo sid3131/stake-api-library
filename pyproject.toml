@@ -7,6 +7,11 @@ license = "MIT"
 requires-python = ">=3.10"
 dependencies = ["websocket-client>=1.8"]
 
+[project.urls]
+Homepage = "https://github.com/sid3131/stake-api-library"
+Repository = "https://github.com/sid3131/stake-api-library"
+Issues = "https://github.com/sid3131/stake-api-library/issues"
+
 [project.gui-scripts]
 stake-api = "stake_api.gui:main"
 
