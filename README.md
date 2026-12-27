@@ -5,7 +5,7 @@ Unofficial Python client and GUI for the stake.com API. Needs Python 3.10 or new
 ## Install
 
 ```
-pip install git+https://github.com/sid3131/stake-api-library
+pip install stake-api-library
 ```
 
 Or from a clone:

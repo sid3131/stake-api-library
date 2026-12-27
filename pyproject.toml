@@ -1,5 +1,5 @@
 [project]
-name = "stake-api"
+name = "stake-api-library"
 version = "0.1.0"
 description = "Unofficial Python client and GUI for the stake.com API"
 readme = "README.md"
